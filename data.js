@@ -9,7 +9,7 @@ const apps = [
     },
     {
         name: 'Loyalee',
-        description: 'Stamp loyalty cards in an app',
+        description: 'Digital loyalty cards',
         urls: [
             { src: 'https://loyalee.app', icon: 'images/icons8-globe-50.png', },
             { src: 'https://apps.apple.com/app/id6804460661', icon: 'images/Apple-50.png', },
@@ -25,7 +25,7 @@ const apps = [
     },
     {
         name: 'Cashplan',
-        description: 'Plan ahead budget app',
+        description: 'Plan your budget in advance',
         urls: [
             { src: 'https://apps.apple.com/app/id1500199497', icon: 'images/Apple-50.png', },
             { src: 'https://play.google.com/store/apps/details?id=com.apptakk.cashplan', icon: 'images/Android-OS-50.png', },
@@ -44,7 +44,7 @@ const apps = [
 const repos = [
     {
         name: 'vid',
-        description: 'My vi-like editor in Dart',
+        description: 'A vi-like editor written in Dart',
         urls: [
             { src: 'https://github.com/erf/vid', icon: 'images/icons8-github.png', },
         ]
